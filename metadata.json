@@ -1,0 +1,5 @@
+{
+  "name": "SafeTube",
+  "description": "A calm, child-safe educational video portal that shields kids from the YouTube algorithm using an AI-validated whitelist approach.",
+  "requestFramePermissions": []
+}
